@@ -58,10 +58,11 @@ AussieEcoLens 是一个基于 AWS 与 GCP 构建的跨云 AI 野生动物识别�
 后续将在本仓库补充：
 
 - 系统架构图
-- 功能页面截图
-- API 测试结果
-- CloudWatch 日志截图
-- 跨云数据流说明
+- 用户登录与认证流程截图
+- 核心 REST API 测试结果
+- CloudWatch 日志排查记录
+- S3 与 DynamoDB 数据验证
+- S3 Presigned URL 跨云数据流说明
 
 ## 学术诚信与版权说明
 
