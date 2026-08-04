@@ -11,9 +11,7 @@ AussieEcoLens 是一个基于 AWS 与 GCP 构建的跨云 AI 野生动物识别�
 
 ## 系统架构
 
-![AussieEcoLens 系统架构](./AussieEcoLens%20176group.drawio.png)
 
-[查看高清 PDF 版本](./AussieEcoLens%20176group.drawio.pdf)
 
 ## 技术栈
 
