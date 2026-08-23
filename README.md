@@ -9,9 +9,22 @@ AussieEcoLens 是一个基于 AWS 与 GCP 构建的跨云 AI 野生动物识别�
 
 本项目为 Monash University 课程团队项目。本仓库仅用于展示项目背景、系统架构、本人负责内容与测试结果，不公开完整课程源码、原始作业材料及完整报告。
 
-## 系统架构
+## 项目展示
 
+### 产品首页
+AussieEcoLens 支持媒体上传、识别结果查询、标签管理、文件删除及提醒等功能。
 
+![AussieEcoLens Product Overview](images/AussieEcoLens_01_Product_Overview.png)
+
+### 媒体上传
+支持图片和视频上传，并生成 Media ID，用于后续查询、标签管理及删除操作。
+
+![AussieEcoLens Media Upload](images/AussieEcoLens_02_Media_Upload.png)
+
+### AWS CloudWatch 运行日志
+使用 AWS CloudWatch 查看 Lambda 执行日志，用于验证服务运行状态和辅助问题排查。
+
+![AussieEcoLens CloudWatch](images/AussieEcoLens_03_CloudWatch.png)
 
 ## 技术栈
 
