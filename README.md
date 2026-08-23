@@ -14,17 +14,17 @@ AussieEcoLens 是一个基于 AWS 与 GCP 构建的跨云 AI 野生动物识别�
 ### 产品首页
 AussieEcoLens 支持媒体上传、识别结果查询、标签管理、文件删除及提醒等功能。
 
-![AussieEcoLens Product Overview](AussieEcoLens_01_Product_Overview.png)
+![AussieEcoLens Product Overview](AussieEcoLens_01_Product_Overview.png.png)
 
 ### 媒体上传
 支持图片和视频上传，并生成 Media ID，用于后续查询、标签管理及删除操作。
 
-![AussieEcoLens Media Upload](AussieEcoLens_02_Media_Upload.png)
+![AussieEcoLens Media Upload](AussieEcoLens_02_Media_Upload.png.png)
 
 ### AWS CloudWatch 运行日志
 使用 AWS CloudWatch 查看 Lambda 执行日志，用于验证服务运行状态和辅助问题排查。
 
-![AussieEcoLens CloudWatch](AussieEcoLens_03_AWS_CloudWatch.png)
+![AussieEcoLens CloudWatch](AussieEcoLens_03_AWS_CloudWatch.png.png)
 ## 技术栈
 
 - AWS Cognito
