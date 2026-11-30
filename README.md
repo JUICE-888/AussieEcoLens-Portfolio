@@ -14,7 +14,7 @@ AussieEcoLens 是蒙纳士大学团队开发的跨云 AI 野生动物识别项�
 
 **English**
 
-AussieEcoLens is a cloud-based platform for wildlife species recognition. Users can upload images or videos, view AI-generated recognition results, search uploaded media, manage tags, delete files, and receive email notifications.
+AussieEcoLens is a cloud-based platform for wildlife species recognition. Users can upload images or videos, view AI-based wildlife recognition results, search uploaded media, manage tags, delete files, and receive email notifications.
 
 The system combines cloud services from AWS and GCP to support media processing, data management, authentication, and API-based communication.
 
