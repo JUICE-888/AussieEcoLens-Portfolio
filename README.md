@@ -1,6 +1,6 @@
-
 # AussieEcoLens | Cross-Cloud AI Wildlife Recognition Platform
-# 跨云 AI 野生动物识别平台
+
+**跨云 AI 野生动物识别平台**
 
 **Monash University | University Team Project | Personal Portfolio**
 
